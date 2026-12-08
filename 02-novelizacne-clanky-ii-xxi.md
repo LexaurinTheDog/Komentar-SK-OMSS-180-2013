@@ -488,7 +488,7 @@ Príklad: Rozhodnutie, ktoré podľa zákona o rybárstve vydal okresný úrad v
 
 Čl. XIX novelizoval zákon č. 442/2002 Z. z. o verejných vodovodoch a verejných kanalizáciách. (Čl. XVIII nie je v konsolidovanom znení zverejnenom na Slov-Lexe uvedený, preto sa mu komentár samostatne nevenuje.)
 
-Bod 1 vypustil z § 36 ods. 4 písm. c) a prečísloval nasledujúce písmená; ide o legislatívne prispôsobenie úpravy pôsobnosti novej sústave orgánov. Body 2 a 3 plošne nahradili „obvodný úrad životného prostredia“ pojmom „okresný úrad“ a „krajský úrad životného prostredia“ pojmom „okresný úrad v sídle kraja“.
+Bod 1 vypustil z § 36 ods. 4 písm. c) a prečísloval nasledujúce písmená; ide o legislatívne prispôsobenie úpravy pôsobnosti novej sústave orgánov. Zvyšné dva body vykonali terminologickú výmenu: kde zákon o verejných vodovodoch a kanalizáciách hovoril o obvodnom úrade životného prostredia, hovorí odteraz o okresnom úrade, a namiesto krajského úradu životného prostredia uvádza okresný úrad v sídle kraja.
 
 Výsledkom je dvojstupňová sústava miestnych orgánov štátnej správy vo veciach verejných vodovodov a kanalizácií: okresný úrad a okresný úrad v sídle kraja. Tento model zodpovedá § 4 ods. 2 písm. b), podľa ktorého okresný úrad v sídle kraja rozhoduje v druhom stupni vo veciach prvostupňových rozhodnutí okresných úradov v kraji.
 

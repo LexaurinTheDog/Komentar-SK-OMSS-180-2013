@@ -48,7 +48,7 @@ Príklad: Ak osobitný predpis upravuje vymáhanie povinnosti uloženej rozhodnu
 
 Čl. XXIII novelizoval vodný zákon (zákon č. 364/2004 Z. z.) v troch bodoch. Ide o predpis s rozsiahlou agendou orgánov štátnej vodnej správy, ktorú vykonávali obvodné a krajské úrady životného prostredia.
 
-Bod 1 v § 60 ods. 6 a § 61 písm. i) nahradil spojenie „všeobecne záväznou vyhláškou“ slovom „vyhláškou“. Ide o splnomocnenia, na základe ktorých orgán štátnej vodnej správy vydáva predpis (napr. pri vymedzení určitých území alebo opatrení), a zmena zjednocuje jeho označenie podľa § 5 ods. 1 tohto zákona. Body 2 a 3 plošne nahradili „obvodný úrad životného prostredia“ pojmom „okresný úrad“ a „krajský úrad životného prostredia“ pojmom „okresný úrad v sídle kraja“.
+Bod 1 v § 60 ods. 6 a § 61 písm. i) nahradil spojenie „všeobecne záväznou vyhláškou“ slovom „vyhláškou“. Ide o splnomocnenia, na základe ktorých orgán štátnej vodnej správy vydáva predpis (napr. pri vymedzení určitých území alebo opatrení), a zmena zjednocuje jeho označenie podľa § 5 ods. 1 tohto zákona. Podľa bodov 2 a 3 sa orgánmi štátnej vodnej správy namiesto obvodných a krajských úradov životného prostredia stali okresné úrady a okresné úrady v sídle kraja.
 
 Štátna vodná správa tak po reforme pôsobí v dvoch stupňoch v rámci okresných úradov. Miestna príslušnosť sa riadi prílohou č. 1 [§ 3 ods. 1 písm. e)]; v prípade konaní zrušených orgánov, ktoré neboli skončené do 30. septembra 2013, platilo pravidlo kontinuity podľa § 9 ods. 11 a 12.
 
@@ -272,7 +272,7 @@ Príklad: Ak zákon o elektronickom výbere mýta ukladá určitú súčinnosť 
 
 Čl. XXXII novelizoval zákon č. 359/2007 Z. z. o prevencii a náprave environmentálnych škôd. Zmeny sú stručné, ale zasahujú do vymedzenia sústavy orgánov štátnej správy na tomto úseku.
 
-Bod 1 vypustil z § 17 písm. a) a prečísloval nasledujúce písmená; ide o prispôsobenie úpravy zániku samostatných orgánov životného prostredia. Body 2 a 3 plošne nahradili „obvodný úrad životného prostredia“ pojmom „okresný úrad“ a „krajský úrad životného prostredia“ pojmom „okresný úrad v sídle kraja“.
+Bod 1 vypustil z § 17 písm. a) a prečísloval nasledujúce písmená; ide o prispôsobenie úpravy zániku samostatných orgánov životného prostredia. Body 2 a 3 potom v celom zákone o environmentálnych škodách preniesli úlohy obvodného úradu životného prostredia na okresný úrad a úlohy krajského úradu životného prostredia na okresný úrad v sídle kraja.
 
 V oblasti environmentálnych škôd má okresný úrad postavenie orgánu, ktorý prijíma oznámenia o hrozbe alebo vzniku škody a rozhoduje o preventívnych a nápravných opatreniach v rozsahu, ktorý mu zákon zveruje. Jeho miestna príslušnosť sa riadi prílohou č. 1 [§ 3 ods. 1 písm. e)].
 
@@ -546,7 +546,7 @@ Príklad: Pri III. stupni povodňovej aktivity v obci v okrese Detva hlási obec
 
 Bod 1 nanovo sformuloval § 12 ods. 4: okresný úrad v sídle kraja vydáva akčný plán vyhláškou a priebežne zverejňuje informácie o jeho plnení. Akčný plán (opatrenia na zlepšenie kvality ovzdušia v určitej oblasti) sa tak stáva všeobecne záväzným právnym predpisom, ktorý sa vyhlasuje vo Vestníku vlády (§ 5 ods. 2) a zaväzuje adresátov odo dňa účinnosti (§ 5 ods. 3). Povinnosť priebežne zverejňovať informácie o jeho plnení posilňuje publicitu nad rámec § 5 ods. 4.
 
-Body 2 a 3 plošne nahradili „obvodný úrad životného prostredia“ (okrem § 32 ods. 7, 9, 10 a 13) a „krajský úrad životného prostredia“ (okrem § 32 ods. 19). V ustanoveniach, na ktoré sa výnimky vzťahujú, sa zámerne zachováva pôvodné označenie orgánu, ktoré by mechanické nahradenie skreslilo.
+Body 2 a 3 plošne nahradili „obvodný úrad životného prostredia“ (okrem § 32 ods. 7, 9, 10 a 13) a „krajský úrad životného prostredia“ (okrem § 32 ods. 19). V ustanoveniach, na ktoré sa výnimky vzťahujú, zostáva pôvodné označenie orgánu zachované; text novely dôvod výnimiek neuvádza, z ich formulácie však vyplýva, že zákonodarca v nich mechanické nahradenie názvu nechcel.
 
 Ochrana ovzdušia patrí do starostlivosti o životné prostredie [§ 3 ods. 1 písm. e)], teda do sústavy podľa prílohy č. 1. Keďže akčný plán vydáva okresný úrad v sídle kraja, jeho územná pôsobnosť sa vzťahuje na celý kraj (§ 3 ods. 3).
 
