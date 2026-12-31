@@ -53,6 +53,14 @@ Odsek 4 priznáva okresnému úradu spôsobilosť byť účastníkom súdneho a 
 - *NS SR* [4Sžrk/3/2019](https://obcan.justice.sk/content/public/item/f786eab8-5c92-4c89-a4d5-1030b2b1faa1) — 5. 5. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžrk-3-2019.md)
   > „Pokiaľ ide o označenie žalovaného v napadnutom rozsudku, Najvyšší súd Slovenskej republiky sa stotožňuje s názorom krajského súdu, že Okresný úrad Nitra má spôsobilosť byť účastníkom súdneho konania a samostatne konať pred súdom v rozsahu svojej pôsobnosti (§ 2 ods. 4 zákona č. 180/2013 Z.z. o organizácii miestnej štátnej správy a o zmene a doplnení niektorých zákonov). Rozhodnutia napadnuté žalobou podanou v predmetnom súdnom konaní boli vydané jednotlivými organizačnými útvarmi Okresného úradu Nitra, teda boli vydané miestnym orgánom štátnej správy, ktorého pasívnu legitimáciu nemožno spochybniť.“
 
+<a name="jud-sk-9168dc50f23303924b56"></a>
+
+- *NSS SR* [7Svk/13/2022](judikatura/NSS-SR-7Svk-13-2022.md) — 31. 5. 2023, bod 17
+
+  > Naopak, aj pre túto stavbu mal byť na základe § 117 ods. 1 stavebného zákona stavebným úradom obec, t. j. v danom prípade Mesto Nitra. Žalovaný potom podľa § 4 ods. 1 písm. b) prvého bodu zákona č. 608/2003 Z. z. v spojení s § 2 ods. 3 a § 9 ods. 15 zákona č. 180/2013 Z. z. správne vo veci konal ako odvolací orgán. Preto nebol správny názor správny súdu, že rozhodnutie bolo vydané orgánom, ktorý na to nebol oprávnený.
+
+  **Význam pre ustanovenie** — Osvedčenie o významnej investícii sa týkalo prípravy strategického parku. Podľa bodu 17 sa nevzťahovalo na logistickú halu jednotlivého investora a samostatné osvedčenie pre halu sa nepreukázalo. V prvom stupni preto malo konať mesto Nitra. Príslušnosť okresného úradu rozhodovať o odvolaní súd odvodil zo spojenia § 2 ods. 3 a § 9 ods. 15 s § 4 ods. 1 písm. b) prvým bodom zákona č. 608/2003 Z. z. Kasačný súd zrušil rozsudok a vec vrátil správnemu súdu. Ďalšie žalobné body vrátane dopravného napojenia a posudzovania vplyvov na životné prostredie zostali otvorené (body 23 a 24).
+
 ### § 3 — Sídla a územné obvody okresných úradov
 
 **Znenie predpisu:**
