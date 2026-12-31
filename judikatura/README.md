@@ -1,6 +1,6 @@
 # Judikatúra citovaná v komentári (OMSS-180-2013)
 
-Tento priečinok obsahuje rozhodnutia citované v komentári — 8 rozhodnutí, 8 citácií pri 6 z 14 komentovaných ustanovení.
+Tento priečinok obsahuje rozhodnutia citované v komentári — 9 rozhodnutí, 9 citácií pri 6 z 14 komentovaných ustanovení.
 
 **Metóda:** Judikatúra pochádza výhradne z miestnych zdrojov (lokálne kópie rozhodnutí Najvyššieho súdu SR a Najvyššieho správneho súdu SR). Citované sú doslovné pasáže z odôvodnenia; pri rozhodnutiach so zverejnenou právnou vetou je uvedená aj tá. Pri každom rozhodnutí je odkaz na znenie predpisu účinné ku dňu rozhodnutia — staršie rozhodnutia mohli vychádzať z odlišného znenia. Platí zásada: radšej neuviesť nič, než uviesť nepriliehavé alebo neisté — ustanovenia bez vhodnej judikatúry v miestnych zdrojoch preto žiadnu citáciu nemajú.
 
@@ -12,6 +12,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 8 rozhodnutí, 
 | NSS SR | [6Sžk/17/2021](NSS-SR-6Sžk-17-2021.md) | 30. 3. 2022 | uznesenie | § 5 | [NSS-SR-6Sžk-17-2021.md](NSS-SR-6Sžk-17-2021.md) |
 | NSS SR | [7Svk/5/2023](NSS-SR-7Svk-5-2023.md) | 30. 1. 2025 | rozsudok | § 6 | [NSS-SR-7Svk-5-2023.md](NSS-SR-7Svk-5-2023.md) |
 | NSS SR | [7Svk/6/2021](NSS-SR-7Svk-6-2021.md) | 19. 12. 2022 | rozsudok | § 2 | [NSS-SR-7Svk-6-2021.md](NSS-SR-7Svk-6-2021.md) |
+| NSS SR | [7Svk/13/2022](NSS-SR-7Svk-13-2022.md) | 31. 5. 2023 | rozsudok | § 2 | [NSS-SR-7Svk-13-2022.md](NSS-SR-7Svk-13-2022.md) |
 | NSS SR | [8Sžk/22/2021](NSS-SR-8Sžk-22-2021.md) | 25. 8. 2022 | rozsudok | § 3 | [NSS-SR-8Sžk-22-2021.md](NSS-SR-8Sžk-22-2021.md) |
 | NSS SR | [8Sžk/29/2021](NSS-SR-8Sžk-29-2021.md) | 29. 9. 2022 | rozsudok | § 4 | [NSS-SR-8Sžk-29-2021.md](NSS-SR-8Sžk-29-2021.md) |
 
